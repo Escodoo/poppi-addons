@@ -1,6 +1,6 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
-<odoo>
-  <data noupdate="1">
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+
     <record id="account_group_1" model="account.group.template">
       <field name="chart_template_id" ref="l10n_br_coa_poppi_chart_template" />
       <field name="code_prefix_start">1</field>
@@ -919,5 +919,5 @@
       <field name="name">ENCERRAMENTO DO EXERCICIO</field>
       <field name="parent_id" ref="l10n_br_coa_poppi.account_group_611" />
     </record>
-  </data>
+
 </odoo>

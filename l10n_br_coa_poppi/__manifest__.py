@@ -9,8 +9,8 @@
     "author": "Escodoo",
     "development_status": "Production/Stable",
     "website": "https://github.com/Escodoo/poppi-addons",
-    "version": "14.0.1.0.0",
-    "depends": ["l10n_br_coa"],
+    "version": "16.0.1.0.0",
+    "depends": ["l10n_br_coa", "l10n_br_base"],
     "data": [
         "data/l10n_br_coa_poppi_template.xml",
         "data/account_group.xml",
