@@ -13,10 +13,17 @@ class Tax(models.Model):
     def _compute_icms(self, tax, taxes_dict, **kwargs):
         result = super()._compute_icms(tax, taxes_dict, **kwargs)
         icms = result[tax.tax_domain]
-        # The fiscal engine sets the sharing percentage only when DIFAL applies.
+        partner = kwargs.get("partner")
+        difal_origin_perc = icms.get("difal_origin_perc")
+        difal_dest_perc = icms.get("difal_dest_perc")
+        # The fiscal engine sets the sharing percentage and shares only when
+        # DIFAL applies.
         if (
             "icms_sharing_percent" not in icms
-            or kwargs["partner"].state_id.code not in ICMS_DIFAL_UNIQUE_BASE
+            or difal_origin_perc is None
+            or difal_dest_perc is None
+            or not partner
+            or partner.state_id.code not in ICMS_DIFAL_UNIQUE_BASE
         ):
             return result
 
@@ -26,7 +33,7 @@ class Tax(models.Model):
         difal = destination_icms - icms["tax_value"]
         icms.update(
             icms_dest_base=base,
-            icms_origin_value=currency.round(difal * icms["difal_origin_perc"] / 100),
-            icms_dest_value=currency.round(difal * icms["difal_dest_perc"] / 100),
+            icms_origin_value=currency.round(difal * difal_origin_perc / 100),
+            icms_dest_value=currency.round(difal * difal_dest_perc / 100),
         )
         return result
