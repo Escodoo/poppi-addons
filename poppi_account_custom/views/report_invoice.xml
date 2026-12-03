@@ -20,7 +20,7 @@
 
         <!-- Keep one external layout article per invoice for Odoo's PDF splitting. -->
         <xpath expr="//t[@t-set='layout_document_title']" position="attributes">
-            <attribute name="t-if">not current_installment</attribute>
+            <attribute name="t-if" add="not current_installment" separator=" and " />
         </xpath>
         <xpath expr="//div[@id='informations']" position="before">
             <div t-if="o.document_number" name="poppi_document_number">
@@ -46,16 +46,14 @@
             </div>
         </xpath>
         <xpath expr="//div[@name='due_date']" position="attributes">
-            <attribute
-                name="t-if"
-            >not current_installment and o.invoice_date_due and o.move_type == 'out_invoice' and o.state == 'posted'</attribute>
+            <attribute name="t-if" add="not current_installment" separator=" and " />
         </xpath>
 
         <xpath expr="//th[@name='th_taxes']" position="attributes">
-            <attribute name="t-if">not current_installment</attribute>
+            <attribute name="t-if" add="not current_installment" separator=" and " />
         </xpath>
         <xpath expr="//td[span[@id='line_tax_ids']]" position="attributes">
-            <attribute name="t-if">not current_installment</attribute>
+            <attribute name="t-if" add="not current_installment" separator=" and " />
         </xpath>
         <xpath
             expr="//t[@t-call='account.document_tax_totals']/t[@t-set='tax_totals']"
