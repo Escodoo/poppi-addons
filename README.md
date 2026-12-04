@@ -21,6 +21,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
+[l10n_br_coa_poppi](l10n_br_coa_poppi/) | 18.0.1.0.1 |  | Plano de Contas Formato Poppi
 [l10n_br_fiscal_difal_simple_for_all_uf](l10n_br_fiscal_difal_simple_for_all_uf/) | 18.0.1.0.1 |  | Brazillian Fiscal DIFAL Simple in all UF
 [poppi_account_custom](poppi_account_custom/) | 18.0.1.0.0 |  | Poppi Account Custom
 [poppi_delivery_custom](poppi_delivery_custom/) | 18.0.1.0.0 |  | Poppi Delivery Custom
