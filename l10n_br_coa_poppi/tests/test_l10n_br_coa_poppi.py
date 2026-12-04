@@ -1,20 +1,14 @@
 # Copyright 2023 - TODAY, Marcel Savegnago <marcel.savegnago@escodoo.com.br>
 # License AGPL-3 - See http://www.gnu.org/licenses/agpl-3.0.html
 
-from unittest.mock import patch
-
 from odoo.tests.common import TransactionCase
-
-from ..hooks import post_init_hook
 
 
 class L10nBrCoaPoppi(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.l10n_br_coa_poppi = cls.env.ref(
-            "l10n_br_coa_poppi.l10n_br_coa_poppi_chart_template"
-        )
+        cls.l10n_br_coa_poppi = cls.env["account.chart.template"]
         cls.l10n_br_company = cls.env["res.company"].create(
             {
                 "name": "Empresa Teste do Plano de Contas",
@@ -22,11 +16,13 @@ class L10nBrCoaPoppi(TransactionCase):
                 "country_id": cls.env.ref("base.br").id,
             }
         )
-        cls.l10n_br_coa_poppi.try_loading(company=cls.l10n_br_company)
+        cls.l10n_br_coa_poppi.try_loading(
+            "br_poppi", cls.l10n_br_company, install_demo=False
+        )
 
     def test_l10n_br_coa_poppi(self):
         """Test installing the chart of accounts template in a new company"""
-        self.assertEqual(self.l10n_br_coa_poppi, self.l10n_br_company.chart_template_id)
+        self.assertEqual(self.l10n_br_company.chart_template, "br_poppi")
         self.assertTrue(self.l10n_br_company.anglo_saxon_accounting)
         self.assertEqual(self.l10n_br_company.cash_account_code_prefix, "111.01.")
         self.assertEqual(self.l10n_br_company.bank_account_code_prefix, "111.02.")
@@ -46,15 +42,21 @@ class L10nBrCoaPoppi(TransactionCase):
             "ipi": ("211.05.07", "112.07.02"),
         }
         for group, (code, refund_code) in mappings.items():
-            taxes = self.env["account.tax"].search(
-                [
-                    ("company_id", "=", self.l10n_br_company.id),
-                    (
-                        "tax_group_id",
-                        "=",
-                        self.env.ref(f"l10n_br_coa.tax_group_{group}").id,
-                    ),
-                ]
+            taxes = (
+                self.env["account.tax"]
+                .with_company(self.l10n_br_company)
+                .search(
+                    [
+                        ("company_id", "=", self.l10n_br_company.id),
+                        (
+                            "tax_group_id",
+                            "=",
+                            self.l10n_br_coa_poppi.with_company(self.l10n_br_company)
+                            .ref(f"tax_group_{group}")
+                            .id,
+                        ),
+                    ]
+                )
             )
             self.assertTrue(taxes)
             for tax in taxes:
@@ -75,19 +77,11 @@ class L10nBrCoaPoppi(TransactionCase):
                     )
                     self.assertTrue(tax_lines)
                     for line in tax_lines:
-                        self.assertEqual(line.account_id.code, account_code)
-
-    def test_post_init_hook_without_demo_company(self):
-        self.env["ir.model.data"].search(
-            [("module", "=", "l10n_br_coa_poppi"), ("name", "=", "poppi_company")]
-        ).unlink()
-        self.assertFalse(
-            self.env.ref("l10n_br_coa_poppi.poppi_company", raise_if_not_found=False)
-        )
-        with (
-            patch.object(type(self.l10n_br_coa_poppi), "try_loading") as load_chart,
-            patch("odoo.tools.convert_file") as load_journal,
-        ):
-            post_init_hook(self.env.cr, self.env.registry)
-        load_chart.assert_not_called()
-        load_journal.assert_not_called()
+                        self.assertEqual(
+                            line.account_id.code,
+                            account_code,
+                            f"{tax.name}: deductible={tax.deductible}, "
+                            f"withholdable={tax.withholdable}, "
+                            f"document={line.document_type}, "
+                            f"currency={tax.company_id.currency_id.name}",
+                        )
