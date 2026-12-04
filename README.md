@@ -17,7 +17,15 @@ Poppi add-ons used to extend or customize Odoo functions
 
 [//]: # (addons)
 
-This part will be replaced when running the oca-gen-addons-table script from OCA/maintainer-tools.
+Available addons
+----------------
+addon | version | maintainers | summary
+--- | --- | --- | ---
+[l10n_br_fiscal_difal_simple_for_all_uf](l10n_br_fiscal_difal_simple_for_all_uf/) | 18.0.1.0.1 |  | Brazillian Fiscal DIFAL Simple in all UF
+[poppi_account_custom](poppi_account_custom/) | 18.0.1.0.0 |  | Poppi Account Custom
+[poppi_delivery_custom](poppi_delivery_custom/) | 18.0.1.0.0 |  | Poppi Delivery Custom
+[poppi_manufacture_custom](poppi_manufacture_custom/) | 18.0.1.0.0 |  | Poppi Manufacture Custom
+[poppi_purchase_custom](poppi_purchase_custom/) | 18.0.1.0.0 |  | Poppi Purchase Custom
 
 [//]: # (end addons)
 
