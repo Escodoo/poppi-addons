@@ -11,4 +11,5 @@ xmldiff
 # standard property accounts (e.g. cost_of_production) stock_account/
 # mrp_account expect every chart template to define. Pulls our patched
 # l10n_br_account, which falls back to the complete generic_coa instead.
-odoo-addon-l10n_br_account @ git+https://github.com/Escodoo/l10n-brazil.git@18.0-fix-l10n_br_account-chart-template-fallback#subdirectory=l10n_br_account
+# Pin a revision that also handles missing fiscal totals in purchase orders.
+odoo-addon-l10n_br_account @ git+https://github.com/Escodoo/l10n-brazil.git@221b54b16aa8026f10c649335901337c40865c44#subdirectory=l10n_br_account
