@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Tax Definitions IBS/CBS/IS para 2026 (Teste: 0,05% IBS UF + 0,05% IBS Mun + 0,1% CBS) -->
+    <!-- Usam tax_groups base para 2026 (tax_ibs_0_1, tax_cbs_0_9) -->
+
+    <!-- IBS UF 2026 - Regra geral (0,05% via tax_ibs_0_1) -->
+    <record id="tax_def_ibs_uf_2026_geral" model="l10n_br_fiscal.tax.definition">
+        <field name="name">IBS UF 2026 - Geral</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="l10n_br_fiscal.tax_group_ibs"/>
+        <field name="tax_id" ref="l10n_br_fiscal.tax_ibs_0_1"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_ibs_000"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_start">2026-01-01</field>
+        <field name="date_end">2026-12-31</field>
+        <field name="state">approved</field>
+    </record>
+
+    <!-- IBS Mun 2026 - Regra geral (0,05% via tax_ibs_0_1) -->
+    <record id="tax_def_ibs_mun_2026_geral" model="l10n_br_fiscal.tax.definition">
+        <field name="name">IBS Municipal 2026 - Geral</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="l10n_br_fiscal.tax_group_ibs"/>
+        <field name="tax_id" ref="l10n_br_fiscal.tax_ibs_0_1"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_ibs_000"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_start">2026-01-01</field>
+        <field name="date_end">2026-12-31</field>
+        <field name="state">approved</field>
+    </record>
+
+    <!-- CBS 2026 - Regra geral (0,1% via tax_cbs_0_9) -->
+    <record id="tax_def_cbs_2026_geral" model="l10n_br_fiscal.tax.definition">
+        <field name="name">CBS 2026 - Geral</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="l10n_br_fiscal.tax_group_cbs"/>
+        <field name="tax_id" ref="l10n_br_fiscal.tax_cbs_0_9"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_cbs_000"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_start">2026-01-01</field>
+        <field name="date_end">2026-12-31</field>
+        <field name="state">approved</field>
+    </record>
+
+    <!-- IS 2026 - Produtos específicos (exemplo) -->
+    <record id="tax_def_is_2026_cigarros" model="l10n_br_fiscal.tax.definition">
+        <field name="name">IS 2026 - Cigarros</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="l10n_br_fiscal.tax_group_is"/>
+        <field name="tax_id" ref="tax_is_2027"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_is_000"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_start">2026-01-01</field>
+        <field name="date_end">2026-12-31</field>
+        <field name="state">approved</field>
+        <field name="ncms">2402</field>
+    </record>
+</odoo>

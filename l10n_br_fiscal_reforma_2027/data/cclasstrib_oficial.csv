@@ -1,0 +1,35 @@
+"id","code","name","description","rate_type","regular_taxation","presumed_credit","credit_reversal","tax_ibs_id:id","tax_cbs_id:id","tax_is_id:id"
+"cclasstrib_000001","000001","Tributação integral","Tributação integral pelo IBS e CBS","2","True","False","False","tax_ibs_uf_2027","tax_cbs_2027","tax_is_2027"
+"cclasstrib_000002","000002","Tributação integral com alíquota reduzida","Tributação integral com alíquota reduzida","2","True","False","False","tax_ibs_uf_2027","tax_cbs_2027","tax_is_2027"
+"cclasstrib_000003","000003","Isenção","Isenção do IBS e CBS","2","False","False","False","tax_ibs_uf_2027","tax_cbs_2027","tax_is_2027"
+"cclasstrib_000004","000004","Imunidade","Imunidade do IBS e CBS","2","False","False","False","tax_ibs_uf_2027","tax_cbs_2027","tax_is_2027"
+"cclasstrib_000005","000005","Não incidência","Não incidência do IBS e CBS","2","False","False","False","tax_ibs_uf_2027","tax_cbs_2027","tax_is_2027"
+"cclasstrib_000006","000006","Suspensão","Suspensão do IBS e CBS","2","False","False","False","tax_ibs_uf_2027","tax_cbs_2027","tax_is_2027"
+"cclasstrib_200001","200001","Alíquota reduzida 20%","Alíquota reduzida 20% (ex: cesta básica)","2","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_200002","200002","Alíquota reduzida 40%","Alíquota reduzida 40% (ex: medicamentos)","2","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_200003","200003","Alíquota reduzida 50%","Alíquota reduzida 50% (ex: transporte coletivo)","2","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_200004","200004","Alíquota reduzida 60%","Alíquota reduzida 60% (ex: educação)","2","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_200005","200005","Alíquota reduzida 100%","Alíquota reduzida 100% (isenção parcial)","2","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_400001","400001","Isenção - Sem alíquota","Isenção total sem alíquota","2","False","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_410001","410001","Imunidade - Sem alíquota","Imunidade total sem alíquota","2","False","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_410002","410002","Não incidência - Sem alíquota","Não incidência total sem alíquota","2","False","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_550017","550017","Suspensão - Operações com crédito presumido","Suspensão com crédito presumido","2","False","True","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_620001","620001","Uniforme setorial - Combustíveis","Alíquota uniforme setorial combustíveis","3","True","False","False","tax_ibs_uf_2027","tax_cbs_2027","tax_is_2027"
+"cclasstrib_620002","620002","Uniforme setorial - Energia elétrica","Alíquota uniforme setorial energia","3","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_620003","620003","Uniforme setorial - Telecomunicações","Alíquota uniforme setorial telecom","3","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_620004","620004","Uniforme setorial - Transporte","Alíquota uniforme setorial transporte","3","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_620005","620005","Uniforme setorial - Serviços financeiros","Alíquota uniforme setorial financeiros","3","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_620006","620006","Uniforme setorial - Planos de saúde","Alíquota uniforme setorial saúde","3","True","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_800001","800001","Crédito presumido - Agronegócio","Crédito presumido agronegócio","2","False","True","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_800002","800002","Crédito presumido - Indústria","Crédito presumido indústria","2","False","True","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_810001","810001","Crédito presumido - Sem alíquota","Crédito presumido sem alíquota","2","False","True","False","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_820001","820001","Diferimento - Importação","Diferimento na importação","2","False","False","True","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_820002","820002","Diferimento - Exportação","Diferimento na exportação","2","False","False","True","tax_ibs_uf_2027","tax_cbs_2027",""
+"cclasstrib_830001","830001","Não tributado - Sem alíquota","Não tributado sem alíquota","2","False","False","False","tax_ibs_uf_2027","tax_cbs_2027",""
+
+# NOTA: Esta é uma versão template baseada na IT 2025.002 v1.71
+# Para usar a tabela oficial completa (173 códigos):
+# 1. Baixe do Portal NF-e > Tabelas > Classificação Tributária
+# 2. Substitua este arquivo pela versão oficial completa
+# 3. Os códigos 200021 (BP-e TM) e 200050 (BP-e TA) devem ser ligados ao modelo 63
+# 4. O código 000002 continua sem documento (indicador NFS-e Via)

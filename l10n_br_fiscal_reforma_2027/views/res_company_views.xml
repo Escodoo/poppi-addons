@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_company_form_ibscbs_reforma" model="ir.ui.view">
+        <field name="name">res.company.form.ibscbs.reforma</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Reforma Tributária 2027" name="reforma_2027">
+                    <group string="Controle de Vigência">
+                        <group>
+                            <field name="ibscbs_start_date" />
+                            <field name="pis_cofins_end_date" />
+                        </group>
+                    </group>
+                    <group string="Simples Nacional - IBS/CBS">
+                        <group>
+                            <field name="simples_ibs_cbs_regime" />
+                        </group>
+                    </group>
+                    <group string="NF-e - Reforma Tributária" attrs="{'invisible': [('tax_framework', 'not in', ('1', '2'))]}">
+                        <group>
+                            <field name="nfe40_tpRegimeIBSCBS" readonly="1" />
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

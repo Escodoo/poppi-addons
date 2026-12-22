@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Tax Classifications para Reforma Tributária (baseado na IT 2025.002 v1.71) -->
+    <!-- NOTA: Esta é uma versão template. Para usar a tabela oficial completa (173 códigos),
+         baixe do Portal NF-e > Tabelas > Classificação Tributária e substitua este arquivo. -->
+
+    <!-- Tributação integral -->
+    <record id="tax_classification_reforma_000001" model="l10n_br_fiscal.tax.classification">
+        <field name="code">000001</field>
+        <field name="name">Tributação integral</field>
+        <field name="description">Tributação integral pelo IBS e CBS</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_000002" model="l10n_br_fiscal.tax.classification">
+        <field name="code">000002</field>
+        <field name="name">Tributação integral com alíquota reduzida</field>
+        <field name="description">Tributação integral com alíquota reduzida</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_000003" model="l10n_br_fiscal.tax.classification">
+        <field name="code">000003</field>
+        <field name="name">Isenção</field>
+        <field name="description">Isenção do IBS e CBS</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_000004" model="l10n_br_fiscal.tax.classification">
+        <field name="code">000004</field>
+        <field name="name">Imunidade</field>
+        <field name="description">Imunidade do IBS e CBS</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_000005" model="l10n_br_fiscal.tax.classification">
+        <field name="code">000005</field>
+        <field name="name">Não incidência</field>
+        <field name="description">Não incidência do IBS e CBS</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_000006" model="l10n_br_fiscal.tax.classification">
+        <field name="code">000006</field>
+        <field name="name">Suspensão</field>
+        <field name="description">Suspensão do IBS e CBS</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- Alíquota reduzida 20% (ex: cesta básica) -->
+    <record id="tax_classification_reforma_200001" model="l10n_br_fiscal.tax.classification">
+        <field name="code">200001</field>
+        <field name="name">Alíquota reduzida 20%</field>
+        <field name="description">Alíquota reduzida 20% (ex: cesta básica)</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_200002" model="l10n_br_fiscal.tax.classification">
+        <field name="code">200002</field>
+        <field name="name">Alíquota reduzida 40%</field>
+        <field name="description">Alíquota reduzida 40% (ex: medicamentos)</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_200003" model="l10n_br_fiscal.tax.classification">
+        <field name="code">200003</field>
+        <field name="name">Alíquota reduzida 50%</field>
+        <field name="description">Alíquota reduzida 50% (ex: transporte coletivo)</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_200003" model="l10n_br_fiscal.tax.classification">
+        <field name="code">200003</field>
+        <field name="name">Alíquota reduzida 50%</field>
+        <field name="description">Alíquota reduzida 50% (ex: transporte coletivo)</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_200004" model="l10n_br_fiscal.tax.classification">
+        <field name="code">200004</field>
+        <field name="name">Alíquota reduzida 60%</field>
+        <field name="description">Alíquota reduzida 60% (ex: educação)</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_200005" model="l10n_br_fiscal.tax.classification">
+        <field name="code">200005</field>
+        <field name="name">Alíquota reduzida 100%</field>
+        <field name="description">Alíquota reduzida 100% (isenção parcial)</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- Isenção - Sem alíquota -->
+    <record id="tax_classification_reforma_400001" model="l10n_br_fiscal.tax.classification">
+        <field name="code">400001</field>
+        <field name="name">Isenção - Sem alíquota</field>
+        <field name="description">Isenção total sem alíquota</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- Imunidade - Sem alíquota -->
+    <record id="tax_classification_reforma_410001" model="l10n_br_fiscal.tax.classification">
+        <field name="code">410001</field>
+        <field name="name">Imunidade - Sem alíquota</field>
+        <field name="description">Imunidade total sem alíquota</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- Não incidência - Sem alíquota -->
+    <record id="tax_classification_reforma_410002" model="l10n_br_fiscal.tax.classification">
+        <field name="code">410002</field>
+        <field name="name">Não incidência - Sem alíquota</field>
+        <field name="description">Não incidência total sem alíquota</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- Suspensão - Operações com crédito presumido -->
+    <record id="tax_classification_reforma_550017" model="l10n_br_fiscal.tax.classification">
+        <field name="code">550017</field>
+        <field name="name">Suspensão - Operações com crédito presumido</field>
+        <field name="description">Suspensão com crédito presumido</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">True</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- Uniforme setorial -->
+    <record id="tax_classification_reforma_620001" model="l10n_br_fiscal.tax.classification">
+        <field name="code">620001</field>
+        <field name="name">Uniforme setorial - Combustíveis</field>
+        <field name="description">Alíquota uniforme setorial combustíveis</field>
+        <field name="rate_type">3</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_620002" model="l10n_br_fiscal.tax.classification">
+        <field name="code">620002</field>
+        <field name="name">Uniforme setorial - Energia elétrica</field>
+        <field name="description">Alíquota uniforme setorial energia</field>
+        <field name="rate_type">3</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_620003" model="l10n_br_fiscal.tax.classification">
+        <field name="code">620003</field>
+        <field name="name">Uniforme setorial - Telecomunicações</field>
+        <field name="description">Alíquota uniforme setorial telecom</field>
+        <field name="rate_type">3</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_620003" model="l10n_br_fiscal.tax.classification">
+        <field name="code">620003</field>
+        <field name="name">Uniforme setorial - Telecomunicações</field>
+        <field name="description">Alíquota uniforme setorial telecom</field>
+        <field name="rate_type">3</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_620004" model="l10n_br_fiscal.tax.classification">
+        <field name="code">620004</field>
+        <field name="name">Uniforme setorial - Transporte</field>
+        <field name="description">Alíquota uniforme setorial transporte</field>
+        <field name="rate_type">3</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_620005" model="l10n_br_fiscal.tax.classification">
+        <field name="code">620005</field>
+        <field name="name">Uniforme setorial - Serviços financeiros</field>
+        <field name="description">Alíquota uniforme setorial financeiros</field>
+        <field name="rate_type">3</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_620006" model="l10n_br_fiscal.tax.classification">
+        <field name="code">620006</field>
+        <field name="name">Uniforme setorial - Planos de saúde</field>
+        <field name="description">Alíquota uniforme setorial saúde</field>
+        <field name="rate_type">3</field>
+        <field name="regular_taxation">True</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- Crédito presumido -->
+    <record id="tax_classification_reforma_800001" model="l10n_br_fiscal.tax.classification">
+        <field name="code">800001</field>
+        <field name="name">Crédito presumido - Agronegócio</field>
+        <field name="description">Crédito presumido agronegócio</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">True</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_800002" model="l10n_br_fiscal.tax.classification">
+        <field name="code">800002</field>
+        <field name="name">Crédito presumido - Indústria</field>
+        <field name="description">Crédito presumido indústria</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">True</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_810001" model="l10n_br_fiscal.tax.classification">
+        <field name="code">810001</field>
+        <field name="name">Crédito presumido - Sem alíquota</field>
+        <field name="description">Crédito presumido sem alíquota</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">True</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- Diferimento -->
+    <record id="tax_classification_reforma_820001" model="l10n_br_fiscal.tax.classification">
+        <field name="code">820001</field>
+        <field name="name">Diferimento - Importação</field>
+        <field name="description">Diferimento na importação</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">True</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <record id="tax_classification_reforma_820002" model="l10n_br_fiscal.tax.classification">
+        <field name="code">820002</field>
+        <field name="name">Diferimento - Exportação</field>
+        <field name="description">Diferimento na exportação</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">True</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- Não tributado -->
+    <record id="tax_classification_reforma_830001" model="l10n_br_fiscal.tax.classification">
+        <field name="code">830001</field>
+        <field name="name">Não tributado - Sem alíquota</field>
+        <field name="description">Não tributado sem alíquota</field>
+        <field name="rate_type">2</field>
+        <field name="regular_taxation">False</field>
+        <field name="presumed_credit">False</field>
+        <field name="credit_reversal">False</field>
+        <field name="tax_ibs_id" ref="tax_ibs_uf_2027"/>
+        <field name="tax_cbs_id" ref="tax_cbs_2027"/>
+    </record>
+
+    <!-- NOTA: Esta é uma versão template baseada na IT 2025.002 v1.71
+         Para usar a tabela oficial completa (173 códigos):
+         1. Baixe do Portal NF-e > Tabelas > Classificação Tributária
+         2. Substitua este arquivo pela versão oficial completa
+         3. Os códigos 200021 (BP-e TM) e 200050 (BP-e TA) devem ser ligados ao modelo 63
+         4. O código 000002 continua sem documento (indicador NFS-e Via) -->
+</odoo>

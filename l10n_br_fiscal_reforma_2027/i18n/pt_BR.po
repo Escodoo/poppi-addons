@@ -1,0 +1,174 @@
+# Copyright 2024 - TODAY, Escodoo
+# License AGPL-3 - See http://www.gnu.org/licenses/agpl-3.0.html
+
+msgid ""
+msgstr ""
+"Project-Id-Version: 14.0.2.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Escodoo/poppi-addons/issues\n"
+"POT-Creation-Date: 2024-12-22 00:00+0000\n"
+"PO-Revision-Date: 2024-12-22 00:00+0000\n"
+"Last-Translator: Escodoo Team <team@escodoo.com.br>\n"
+"Language-Team: Portuguese (Brazil) <team@escodoo.com.br>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+# Model: res.company
+#: model:res.company,field:ibscbs_start_date,label
+msgid "Início de Vigência IBS/CBS"
+msgstr "Início de Vigência IBS/CBS"
+
+#: model:res.company,field:ibscbs_start_date,help
+msgid "Data de corte global para ativar o cálculo e as tags de IBS e CBS. Se houver adiamento oficial (ex.: 01/03/2027), basta alterar aqui."
+msgstr "Data de corte global para ativar o cálculo e as tags de IBS e CBS. Se houver adiamento oficial (ex.: 01/03/2027), basta alterar aqui."
+
+#: model:res.company,field:pis_cofins_end_date,label
+msgid "Fim de Vigência PIS/COFINS"
+msgstr "Fim de Vigência PIS/COFINS"
+
+#: model:res.company,field:pis_cofins_end_date,help
+msgid "Último dia de vigência padrão para PIS/COFINS antes da transição."
+msgstr "Último dia de vigência padrão para PIS/COFINS antes da transição."
+
+#: model:res.company,field:simples_ibs_cbs_regime,label
+msgid "Regime IBS/CBS Simples Nacional"
+msgstr "Regime IBS/CBS Simples Nacional"
+
+#: model:res.company,field:simples_ibs_cbs_regime,help
+msgid "Como a empresa do Simples apura IBS e CBS: dentro do DAS (padrão) ou regime regular (opção semestral)."
+msgstr "Como a empresa do Simples apura IBS e CBS: dentro do DAS (padrão) ou regime regular (opção semestral)."
+
+#: model:res.company,field:simples_ibs_cbs_regime,selection:das
+msgid "Dentro do DAS"
+msgstr "Dentro do DAS"
+
+#: model:res.company,field:simples_ibs_cbs_regime,selection:regular
+msgid "Regime Regular (opção semestral)"
+msgstr "Regime Regular (opção semestral)"
+
+#: model:res.company,field:nfe40_tpRegimeIBSCBS,label
+msgid "tpRegimeIBSCBS (NF-e)"
+msgstr "tpRegimeIBSCBS (NF-e)"
+
+#: model:res.company,field:nfe40_tpRegimeIBSCBS,help
+msgid "Regime IBS/CBS para NF-e (NT 2026.005). Valor 1 quando Simples no regime regular."
+msgstr "Regime IBS/CBS para NF-e (NT 2026.005). Valor 1 quando Simples no regime regular."
+
+# Model: fiscal_operation_line
+#: model:l10n_br_fiscal.operation.line,field:ibscbs_date_start,label
+msgid "Início Vigência IBS/CBS (Exceção)"
+msgstr "Início Vigência IBS/CBS (Exceção)"
+
+#: model:l10n_br_fiscal.operation.line,field:ibscbs_date_start,help
+msgid "Se preenchido, sobrescreve/restringe a data global da empresa para esta linha."
+msgstr "Se preenchido, sobrescreve/restringe a data global da empresa para esta linha."
+
+#: model:l10n_br_fiscal.operation.line,field:ibscbs_date_end,label
+msgid "Fim Vigência IBS/CBS (Exceção)"
+msgstr "Fim Vigência IBS/CBS (Exceção)"
+
+#: model:l10n_br_fiscal.operation.line,field:ibscbs_date_end,help
+msgid "Último dia em que esta regra de IBS/CBS é válida para esta linha."
+msgstr "Último dia em que esta regra de IBS/CBS é válida para esta linha."
+
+#: model:l10n_br_fiscal.operation.line,field:cativ_sn_id,label
+msgid "cAtivSN (Simples Nacional)"
+msgstr "cAtivSN (Simples Nacional)"
+
+#: model:l10n_br_fiscal.operation.line,field:cativ_sn_id,help
+msgid "Código de atividade do Simples Nacional para a NF-e (NT 2026.005)."
+msgstr "Código de atividade do Simples Nacional para a NF-e (NT 2026.005)."
+
+# Model: fiscal_document_line
+#: model:l10n_br_fiscal.document.line,field:ibscbs_force_disable,label
+msgid "Ignorar IBS/CBS (Fato Gerador Anterior)"
+msgstr "Ignorar IBS/CBS (Fato Gerador Anterior)"
+
+#: model:l10n_br_fiscal.document.line,field:ibscbs_force_disable,help
+msgid "Marque esta opção ao emitir em 2027 uma nota (ex.: devolução ou complementar) cujo fato gerador ocorreu em 2026."
+msgstr "Marque esta opção ao emitir em 2027 uma nota (ex.: devolução ou complementar) cujo fato gerador ocorreu em 2026."
+
+#: model:l10n_br_fiscal.document.line,field:ibscbs_active,label
+msgid "IBS/CBS Ativo"
+msgstr "IBS/CBS Ativo"
+
+#: model:l10n_br_fiscal.document.line,field:ibscbs_active,help
+msgid "Indica se IBS/CBS/IS está ativo para esta linha com base na data do documento e configurações de vigência."
+msgstr "Indica se IBS/CBS/IS está ativo para esta linha com base na data do documento e configurações de vigência."
+
+# Views
+#: view:l10n_br_fiscal_reforma_2027.view_company_form_reforma,label
+msgid "Reforma Tributária 2027"
+msgstr "Reforma Tributária 2027"
+
+#: view:l10n_br_fiscal_reforma_2027.view_fiscal_operation_line_form_ibscbs,label
+msgid "Reforma Tributária (IBS/CBS)"
+msgstr "Reforma Tributária (IBS/CBS)"
+
+#: view:l10n_br_fiscal_reforma_2027.view_fiscal_document_line_form_ibscbs,label
+msgid "IBS / CBS / IS (Reforma 2027)"
+msgstr "IBS / CBS / IS (Reforma 2027)"
+
+# Data
+#: data:tax_group_reforma,tax_group_ibs_reforma,name
+msgid "IBS (Reforma)"
+msgstr "IBS (Reforma)"
+
+#: data:tax_group_reforma,tax_group_cbs_reforma,name
+msgid "CBS (Reforma)"
+msgstr "CBS (Reforma)"
+
+#: data:tax_group_reforma,tax_group_is_reforma,name
+msgid "IS (Reforma)"
+msgstr "IS (Reforma)"
+
+#: data:tax_reforma,tax_ibs_uf_2027,name
+msgid "IBS UF 2027+ (1,2%)"
+msgstr "IBS UF 2027+ (1,2%)"
+
+#: data:tax_reforma,tax_ibs_mun_2027,name
+msgid "IBS Municipal 2027+ (1,2%)"
+msgstr "IBS Municipal 2027+ (1,2%)"
+
+#: data:tax_reforma,tax_cbs_2027,name
+msgid "CBS 2027+ (8,8%)"
+msgstr "CBS 2027+ (8,8%)"
+
+#: data:tax_reforma,tax_is_2027,name
+msgid "IS 2027+ (10%)"
+msgstr "IS 2027+ (10%)"
+
+# Test names
+#: test:test_transition.TestReformaTransition.test_2026_active_when_company_start_is_2026
+msgid "Test 2026 active when company start is 2026"
+msgstr "Teste 2026 ativo quando início da empresa é 2026"
+
+#: test:test_transition.TestReformaTransition.test_2026_inactive_when_company_start_is_2027
+msgid "Test 2026 inactive when company start is 2027"
+msgstr "Teste 2026 inativo quando início da empresa é 2027"
+
+#: test:test_transition.TestReformaTransition.test_2027_active_with_default_company_start
+msgid "Test 2027 active with default company start"
+msgstr "Teste 2027 ativo com início padrão da empresa"
+
+#: test:test_transition.TestReformaTransition.test_force_disable_in_2027
+msgid "Test force disable in 2027"
+msgstr "Teste desativação forçada em 2027"
+
+#: test:test_transition.TestReformaTransition.test_operation_line_restricts_company_start
+msgid "Test operation line restricts company start"
+msgstr "Teste linha de operação restringe início da empresa"
+
+#: test:test_transition.TestReformaTransition.test_reform_tax_groups_exist
+msgid "Test reform tax groups exist"
+msgstr "Teste grupos de imposto da reforma existem"
+
+#: test:test_transition.TestReformaTransition.test_reform_taxes_exist
+msgid "Test reform taxes exist"
+msgstr "Teste impostos da reforma existem"
+
+#: test:test_transition.TestReformaTransition.test_tax_definitions_exist
+msgid "Test tax definitions exist"
+msgstr "Teste definições de imposto existem"

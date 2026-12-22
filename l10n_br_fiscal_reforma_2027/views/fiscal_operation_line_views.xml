@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_fiscal_operation_line_form_ibscbs" model="ir.ui.view">
+        <field name="name">l10n_br_fiscal.operation.line.form.ibscbs</field>
+        <field name="model">l10n_br_fiscal.operation.line</field>
+        <field name="inherit_id" ref="l10n_br_fiscal.operation_line_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Reforma Tributária (IBS/CBS)" name="ibscbs_reforma">
+                    <group string="Vigência (Exceção)">
+                        <group>
+                            <field name="ibscbs_date_start" />
+                            <field name="ibscbs_date_end" />
+                        </group>
+                    </group>
+                    <group string="Informação">
+                        <field name="tax_classification_id" readonly="1" />
+                        <div class="alert alert-info" role="alert">
+                            A classificação tributária (tax_classification_id) define os impostos IBS/CBS/IS via tax_ibs_id/tax_cbs_id. Alíquotas vêm das Tax Definitions por NCM/CFOP/Estado.
+                        </div>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

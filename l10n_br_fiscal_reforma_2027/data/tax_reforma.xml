@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Taxes IBS/CBS/IS para 2027+ (alíquotas cheias - exemplos, ajustar conforme LC) -->
+    <!-- Usam os novos tax_groups criados neste módulo -->
+    <!-- Incluem campos ICMS ST obrigatórios com defaults -->
+
+    <!-- IBS UF 2027+: alíquota cheia (exemplo 1,2%) -->
+    <record id="tax_ibs_uf_2027" model="l10n_br_fiscal.tax">
+        <field name="name">IBS UF 2027+ (1,2%)</field>
+        <field name="tax_group_id" ref="tax_group_ibs_reforma"/>
+        <field name="percent_amount">1.2</field>
+        <field name="percent_reduction">0.0</field>
+        <field name="percent_debit_credit">0.0</field>
+        <field name="value_amount">0.0</field>
+        <field name="tax_base_type">percent</field>
+        <field name="tax_domain">ibs</field>
+        <field name="icms_base_type">0</field>
+        <field name="icmsst_base_type">4</field>
+        <field name="icmsst_mva_percent">0.0</field>
+        <field name="icmsst_value">0.0</field>
+        <field name="cst_in_id" ref="l10n_br_fiscal.cst_ibs_000"/>
+        <field name="cst_out_id" ref="l10n_br_fiscal.cst_ibs_000"/>
+    </record>
+
+    <!-- IBS Mun 2027+: alíquota cheia (exemplo 1,2%) -->
+    <record id="tax_ibs_mun_2027" model="l10n_br_fiscal.tax">
+        <field name="name">IBS Municipal 2027+ (1,2%)</field>
+        <field name="tax_group_id" ref="tax_group_ibs_reforma"/>
+        <field name="percent_amount">1.2</field>
+        <field name="percent_reduction">0.0</field>
+        <field name="percent_debit_credit">0.0</field>
+        <field name="value_amount">0.0</field>
+        <field name="tax_base_type">percent</field>
+        <field name="tax_domain">ibs</field>
+        <field name="icms_base_type">0</field>
+        <field name="icmsst_base_type">4</field>
+        <field name="icmsst_mva_percent">0.0</field>
+        <field name="icmsst_value">0.0</field>
+        <field name="cst_in_id" ref="l10n_br_fiscal.cst_ibs_000"/>
+        <field name="cst_out_id" ref="l10n_br_fiscal.cst_ibs_000"/>
+    </record>
+
+    <!-- CBS 2027+: alíquota cheia (exemplo 8,8%) -->
+    <record id="tax_cbs_2027" model="l10n_br_fiscal.tax">
+        <field name="name">CBS 2027+ (8,8%)</field>
+        <field name="tax_group_id" ref="tax_group_cbs_reforma"/>
+        <field name="percent_amount">8.8</field>
+        <field name="percent_reduction">0.0</field>
+        <field name="percent_debit_credit">0.0</field>
+        <field name="value_amount">0.0</field>
+        <field name="tax_base_type">percent</field>
+        <field name="tax_domain">cbs</field>
+        <field name="icms_base_type">0</field>
+        <field name="icmsst_base_type">4</field>
+        <field name="icmsst_mva_percent">0.0</field>
+        <field name="icmsst_value">0.0</field>
+        <field name="cst_in_id" ref="l10n_br_fiscal.cst_cbs_000"/>
+        <field name="cst_out_id" ref="l10n_br_fiscal.cst_cbs_000"/>
+    </record>
+
+    <!-- IS: alíquota variável por produto (exemplo 10%) -->
+    <record id="tax_is_2027" model="l10n_br_fiscal.tax">
+        <field name="name">IS 2027+ (10%)</field>
+        <field name="tax_group_id" ref="tax_group_is_reforma"/>
+        <field name="percent_amount">10.0</field>
+        <field name="percent_reduction">0.0</field>
+        <field name="percent_debit_credit">0.0</field>
+        <field name="value_amount">0.0</field>
+        <field name="tax_base_type">percent</field>
+        <field name="tax_domain">is</field>
+        <field name="icms_base_type">0</field>
+        <field name="icmsst_base_type">4</field>
+        <field name="icmsst_mva_percent">0.0</field>
+        <field name="icmsst_value">0.0</field>
+        <field name="cst_in_id" ref="l10n_br_fiscal.cst_is_000"/>
+        <field name="cst_out_id" ref="l10n_br_fiscal.cst_is_000"/>
+    </record>
+</odoo>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_fiscal_document_line_form_ibscbs" model="ir.ui.view">
+        <field name="name">l10n_br_fiscal.document.line.form.ibscbs</field>
+        <field name="model">l10n_br_fiscal.document.line</field>
+        <field name="inherit_id" ref="l10n_br_fiscal.document_line_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="IBS / CBS / IS (Reforma 2027)" name="ibscbs_reforma">
+                    <group string="Controle de Transição">
+                        <group>
+                            <field name="ibscbs_active" />
+                            <field name="ibscbs_force_disable" />
+                        </group>
+                    </group>
+                    <group string="Informação">
+                        <div class="alert alert-info" role="alert">
+                            Valores IBS/CBS/IS são calculados automaticamente pelo motor fiscal (aba "Taxes").
+                            IBS UF e Municipal: usar Tax Definitions separadas com CSTs distintos.
+                            IS (Imposto Seletivo): aplica-se a produtos específicos (cigarros, bebidas, etc.).
+                        </div>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

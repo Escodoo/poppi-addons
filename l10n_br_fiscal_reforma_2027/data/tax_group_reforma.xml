@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- tax_group_ibs já existe no base (CSV) com tax_scope=federal.
+         Como o ID externo "tax_group_ibs" do CSV é diferente do nosso,
+         criamos um novo grupo IBS com scope=state e nome diferente.
+         As tax definitions e taxes apontarão para este novo grupo. -->
+
+    <record id="tax_group_ibs_reforma" model="l10n_br_fiscal.tax.group">
+        <field name="name">IBS (Reforma)</field>
+        <field name="tax_domain">ibs</field>
+        <field name="tax_scope">state</field>
+        <field name="sequence">80</field>
+        <field name="compute_sequence">80</field>
+        <field name="tax_include">False</field>
+        <field name="tax_withholding">False</field>
+    </record>
+
+    <record id="tax_group_cbs_reforma" model="l10n_br_fiscal.tax.group">
+        <field name="name">CBS (Reforma)</field>
+        <field name="tax_domain">cbs</field>
+        <field name="tax_scope">federal</field>
+        <field name="sequence">85</field>
+        <field name="compute_sequence">85</field>
+        <field name="tax_include">False</field>
+        <field name="tax_withholding">False</field>
+    </record>
+
+    <record id="tax_group_is_reforma" model="l10n_br_fiscal.tax.group">
+        <field name="name">IS (Reforma)</field>
+        <field name="tax_domain">is</field>
+        <field name="tax_scope">federal</field>
+        <field name="sequence">90</field>
+        <field name="compute_sequence">90</field>
+        <field name="tax_include">False</field>
+        <field name="tax_withholding">False</field>
+    </record>
+</odoo>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Desativar PIS/COFINS a partir de 2027 (substituídos por CBS) -->
+    <!-- Definições com date_end=2026-12-31 para que não sejam aplicadas em 2027+ -->
+
+    <!-- PIS Saída - Fim vigência 2026 -->
+    <record id="tax_def_pis_out_end_2026" model="l10n_br_fiscal.tax.definition">
+        <field name="name">PIS Saída - Fim 2026</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="l10n_br_fiscal.tax_group_pis"/>
+        <field name="tax_id" ref="l10n_br_fiscal.tax_pis_1_65"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_pis_01"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_end">2026-12-31</field>
+        <field name="state">approved</field>
+    </record>
+
+    <!-- PIS Entrada - Fim vigência 2026 -->
+    <record id="tax_def_pis_in_end_2026" model="l10n_br_fiscal.tax.definition">
+        <field name="name">PIS Entrada - Fim 2026</field>
+        <field name="type_in_out">in</field>
+        <field name="tax_group_id" ref="l10n_br_fiscal.tax_group_pis"/>
+        <field name="tax_id" ref="l10n_br_fiscal.tax_pis_1_65"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_pis_50"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_end">2026-12-31</field>
+        <field name="state">approved</field>
+    </record>
+
+    <!-- COFINS Saída - Fim vigência 2026 -->
+    <record id="tax_def_cofins_out_end_2026" model="l10n_br_fiscal.tax.definition">
+        <field name="name">COFINS Saída - Fim 2026</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="l10n_br_fiscal.tax_group_cofins"/>
+        <field name="tax_id" ref="l10n_br_fiscal.tax_cofins_7_6"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_cofins_01"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_end">2026-12-31</field>
+        <field name="state">approved</field>
+    </record>
+
+    <!-- COFINS Entrada - Fim vigência 2026 -->
+    <record id="tax_def_cofins_in_end_2026" model="l10n_br_fiscal.tax.definition">
+        <field name="name">COFINS Entrada - Fim 2026</field>
+        <field name="type_in_out">in</field>
+        <field name="tax_group_id" ref="l10n_br_fiscal.tax_group_cofins"/>
+        <field name="tax_id" ref="l10n_br_fiscal.tax_cofins_7_6"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_cofins_50"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_end">2026-12-31</field>
+        <field name="state">approved</field>
+    </record>
+</odoo>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Tax Definitions IBS/CBS/IS para 2027+ (Alíquotas Cheias) -->
+    <!-- Usam os novos tax_groups e taxes criados neste módulo -->
+
+    <!-- IBS UF 2027+ - Alíquota cheia (exemplo 1,2%) -->
+    <record id="tax_def_ibs_uf_2027_geral" model="l10n_br_fiscal.tax.definition">
+        <field name="name">IBS UF 2027+ - Geral</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="tax_group_ibs_reforma"/>
+        <field name="tax_id" ref="tax_ibs_uf_2027"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_ibs_000"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_start">2027-01-01</field>
+        <field name="state">approved</field>
+    </record>
+
+    <!-- IBS Mun 2027+ - Alíquota cheia (exemplo 1,2%) -->
+    <record id="tax_def_ibs_mun_2027_geral" model="l10n_br_fiscal.tax.definition">
+        <field name="name">IBS Municipal 2027+ - Geral</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="tax_group_ibs_reforma"/>
+        <field name="tax_id" ref="tax_ibs_mun_2027"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_ibs_000"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_start">2027-01-01</field>
+        <field name="state">approved</field>
+    </record>
+
+    <!-- CBS 2027+ - Alíquota cheia (exemplo 8,8%) -->
+    <record id="tax_def_cbs_2027_geral" model="l10n_br_fiscal.tax.definition">
+        <field name="name">CBS 2027+ - Geral</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="tax_group_cbs_reforma"/>
+        <field name="tax_id" ref="tax_cbs_2027"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_cbs_000"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_start">2027-01-01</field>
+        <field name="state">approved</field>
+    </record>
+
+    <!-- IS 2027+ - Produtos específicos -->
+    <record id="tax_def_is_2027_cigarros" model="l10n_br_fiscal.tax.definition">
+        <field name="name">IS 2027+ - Cigarros</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="tax_group_is_reforma"/>
+        <field name="tax_id" ref="tax_is_2027"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_is_000"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_start">2027-01-01</field>
+        <field name="state">approved</field>
+        <field name="ncms">2402</field>
+    </record>
+
+    <record id="tax_def_is_2027_bebidas" model="l10n_br_fiscal.tax.definition">
+        <field name="name">IS 2027+ - Bebidas alcoólicas</field>
+        <field name="type_in_out">out</field>
+        <field name="tax_group_id" ref="tax_group_is_reforma"/>
+        <field name="tax_id" ref="tax_is_2027"/>
+        <field name="cst_id" ref="l10n_br_fiscal.cst_is_000"/>
+        <field name="is_taxed">True</field>
+        <field name="is_debit_credit">True</field>
+        <field name="date_start">2027-01-01</field>
+        <field name="state">approved</field>
+        <field name="ncms">2203,2204,2205,2206,2208</field>
+    </record>
+</odoo>
